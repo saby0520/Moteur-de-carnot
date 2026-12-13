@@ -27,7 +27,8 @@ Réaliser un programme Python en utilisant la programmation orientée objet (POO
    
 -Chaleur rejetée :
 
-   Qr=Q-W
+   Qr=Q-W  
+   
 3- Résultats obtenus :
 
 Rendement : 50 %
